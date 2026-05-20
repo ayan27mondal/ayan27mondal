@@ -29,10 +29,10 @@ Here are some ideas to get you started:
 ## 🌐 Connect With Me
 
 <p align="left">
-<a href="https://linkedin.com/in/YOUR_LINKEDIN">
+<a href="https://www.linkedin.com/in/ayaniitg/">
 <img src="https://skillicons.dev/icons?i=linkedin" />
 </a>
-<a href="mailto:yourmail@gmail.com">
+<a href="mailto:ayaniitg27business@gmail.com">
 <img src="https://skillicons.dev/icons?i=gmail" />
 </a>
 </p>
@@ -42,7 +42,7 @@ Here are some ideas to get you started:
 ## 💻 Tech Stack
 
 <p align="left">
-<img src="https://skillicons.dev/icons?i=python,mysql,cpp,html,css,javascript,tensorflow,pytorch,git,vscode" />
+<img src="https://skillicons.dev/icons?i=python,mysql,cpp,html,css,javascript,ml,tensorflow,pytorch,git,vscode" />
 </p>
 
 ---
