@@ -2,33 +2,33 @@
 
 **Final Year Mathematics @ IIT Guwahati** | Machine Learning & Data Science
 
-I use a math-first approach to build ML systems — from predictive modeling to quantitative finance. Currently looking for full-time ML/Data Science roles.
+I build and deploy ML systems end-to-end — from model training to live web apps — with a math-first approach. Currently looking for full-time ML/Data Science roles.
 
 ---
 
 ### 🔭 Featured Projects
 
-- **[Gold Price Prediction](https://github.com/ayan27mondal/Gold-Price-Prediction)** — Regression pipeline (Random Forest, XGBoost) forecasting gold prices from financial market indicators, with full EDA and feature engineering.
-- **[Student Performance Prediction](https://github.com/ayan27mondal/Student_Performance_Prediction)** — Classification model predicting academic outcomes from study habits, attendance, and lifestyle factors.
-- **[MA271 – Option Pricing Models](https://github.com/ayan27mondal/MA271-Option-Pricing-Models)** — Implementation of quantitative finance pricing models (add a one-line description of the specific models — Black-Scholes, Monte Carlo, etc. — in the repo itself).
-- **[Diabetics Prediction ML](https://github.com/ayan27mondal/DiabeticsPredictionML-Project)** — Binary classification model for diabetes risk prediction on clinical data.
+- **[ResearchMind – Multi-Agent AI Research System](https://github.com/ayan27mondal/Multi_Agent_Research_AI)** — A four-stage agentic pipeline (Search → Read → Write → Critique) built with LangChain, LangGraph, Tavily, and Streamlit. Retrieves live web sources, generates a structured research report, and self-critiques the output. [Live demo →](https://multiagentresearchaigit-mondal.streamlit.app/)
 
-*(Update this list as you add stronger projects — a fine-tuned LLM or an end-to-end deployed app will outrank these intro-level ones for recruiters.)*
+- **[Option Pricing Calculator](https://github.com/ayan27mondal/Option_Price_Calculater_Visulization)** — Interactive Streamlit app pricing European and American options using Black-Scholes and Cox-Ross-Rubinstein Binomial models, with sensitivity analysis and convergence visualization.
+
+- **[Laptop Price Predictor](https://github.com/ayan27mondal/Laptop_Price_Prediction)** — Tuned XGBoost regression model predicting laptop prices from hardware specs (1,300+ samples), deployed as an interactive Streamlit app. *(CV R² ≈ 0.89)*
+
+- **[Mental Health Score Predictor](https://github.com/ayan27mondal/Mental-Health-Score-Predictor)** — ML model estimating mental health impact scores from student social media usage patterns, deployed as a full-stack web app. [Live demo →](https://mental-health-score-predictor-1-ev3c.onrender.com/)
 
 ---
 
 ### 🛠️ Tech Stack
 
 ![Python](https://img.shields.io/badge/-Python-3776AB?style=flat-square&logo=python&logoColor=white)
-![Pandas](https://img.shields.io/badge/-Pandas-150458?style=flat-square&logo=pandas&logoColor=white)
-![NumPy](https://img.shields.io/badge/-NumPy-013243?style=flat-square&logo=numpy&logoColor=white)
+![LangChain](https://img.shields.io/badge/-LangChain-1C3C3C?style=flat-square)
+![Streamlit](https://img.shields.io/badge/-Streamlit-FF4B4B?style=flat-square&logo=streamlit&logoColor=white)
 ![Scikit-learn](https://img.shields.io/badge/-scikit--learn-F7931E?style=flat-square&logo=scikit-learn&logoColor=white)
 ![XGBoost](https://img.shields.io/badge/-XGBoost-EB5E28?style=flat-square)
-![PyTorch](https://img.shields.io/badge/-PyTorch-EE4C2C?style=flat-square&logo=pytorch&logoColor=white)
-![SQL](https://img.shields.io/badge/-SQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
-![Git](https://img.shields.io/badge/-Git-F05032?style=flat-square&logo=git&logoColor=white)
+![Pandas](https://img.shields.io/badge/-Pandas-150458?style=flat-square&logo=pandas&logoColor=white)
+![NumPy](https://img.shields.io/badge/-NumPy-013243?style=flat-square&logo=numpy&logoColor=white)
 
-*(Remove any tool above you're not actually comfortable being asked about in an interview, and add ones you use that aren't listed — e.g. LangChain, Streamlit, C++, MATLAB.)*
+*(Add/remove based on what you're actually comfortable discussing in an interview — e.g. C++, MATLAB, FAISS, SQL if relevant.)*
 
 ---
 
